@@ -1,0 +1,21 @@
+package streamsdemo;
+
+public class StreamExample5 {
+	
+
+	private static List<MusicalInstrument> musicalInstrument=new ArrayList<>();
+	static {
+		musicalInstrument.add(new MusicalInstrument("Trumpet","brass",299.99));
+		musicalInstrument.add(new MusicalInstrument("Tuba","brass",1149.0));
+		musicalInstrument.add(new MusicalInstrument("Timpani","percussion",2339.0));
+		musicalInstrument.add(new MusicalInstrument("Snare drum","percussion",325.00));
+		musicalInstrument.add(new MusicalInstrument("Piano","keyboard",5179.99));
+		musicalInstrument.add(new MusicalInstrument("Trombone","brass",775.79));
+	}
+
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

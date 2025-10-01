@@ -1,0 +1,12 @@
+package com.coforge.training.bean;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 22, 2025
+*Time     :11:47:27 AM
+*Project  :ShopStop
+*/
+
+public class Cube {
+
+}

@@ -1,0 +1,12 @@
+package com.coforge.training.bean;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 22, 2025
+*Time     :12:13:39 PM
+*Project  :ShopStop
+*/
+
+public class Customer {
+
+}

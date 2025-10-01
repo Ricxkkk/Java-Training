@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.controller;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 29, 2025
+*Time    :12:03:36 PM
+*Project :spring-web
+*/
+
+public class LoginController {
+
+}

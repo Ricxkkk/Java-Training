@@ -1,0 +1,36 @@
+package com.coforge.training.hibernatedemo.model;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 23, 2025
+*Time     :4:36:16 PM
+*Project  :hibernate-demo
+*
+*Model class for Employee entity to save employee details using Hibernate ORM Tool
+*/
+
+public class Employee {
+	
+	private int empId;
+	private String firstName,lastName;
+	private double basic;
+	private String dept;
+	private String email;
+	
+	public Employee() {
+		super();
+	}
+
+	public Employee(int empId, String firstName, String lastName, double basic, String dept, String email) {
+		super();
+		this.empId = empId;
+		this.firstName = firstName;
+		this.lastName = lastName;
+		this.basic = basic;
+		this.dept = dept;
+		this.email = email;
+	}
+
+	
+	
+}

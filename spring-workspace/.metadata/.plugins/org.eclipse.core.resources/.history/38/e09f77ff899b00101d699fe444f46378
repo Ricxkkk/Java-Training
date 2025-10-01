@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.model;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 27, 2025
+*Time    :3:37:34 PM
+*Project :spring-web
+*/
+
+public class User {
+
+}

@@ -1,0 +1,12 @@
+package com.coforge.training.helloworld.controller;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 29, 2025
+*Time    :3:09:10 PM
+*Project :hello-world
+*/
+
+public class HelloViewController {
+
+}

@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.model;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 29, 2025
+*Time    :10:59:27 AM
+*Project :spring-web
+*/
+
+public class Reservation {
+
+}

@@ -1,0 +1,998 @@
+2025-09-18 13:05:25,256 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-22 09:47:07,730 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-22 10:01:14,252 [Worker-8: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-22 15:17:51,839 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-23 09:45:53,427 [Worker-8: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-23 16:07:40,097 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-23 16:18:29,177 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013 [639])
+2025-09-23 16:18:29,179 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013
+2025-09-23 16:18:29,179 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\aopalliance-1.0.jar
+2025-09-23 16:18:29,180 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\guice-5.1.0.jar
+2025-09-23 16:18:29,180 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpclient-4.5.14.jar
+2025-09-23 16:18:29,180 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpcore-4.4.16.jar
+2025-09-23 16:18:29,180 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jansi-2.4.1.jar
+2025-09-23 16:18:29,181 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jcl-over-slf4j-1.7.36.jar
+2025-09-23 16:18:29,181 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-artifact-3.9.9.jar
+2025-09-23 16:18:29,181 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-builder-support-3.9.9.jar
+2025-09-23 16:18:29,182 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-compat-3.9.9.jar
+2025-09-23 16:18:29,182 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-core-3.9.9.jar
+2025-09-23 16:18:29,182 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-embedder-3.9.9.jar
+2025-09-23 16:18:29,183 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-3.9.9.jar
+2025-09-23 16:18:29,183 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-builder-3.9.9.jar
+2025-09-23 16:18:29,184 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-plugin-api-3.9.9.jar
+2025-09-23 16:18:29,184 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-repository-metadata-3.9.9.jar
+2025-09-23 16:18:29,184 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-api-1.9.22.jar
+2025-09-23 16:18:29,185 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-connector-basic-1.9.22.jar
+2025-09-23 16:18:29,185 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-impl-1.9.22.jar
+2025-09-23 16:18:29,186 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-named-locks-1.9.22.jar
+2025-09-23 16:18:29,186 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-provider-3.9.9.jar
+2025-09-23 16:18:29,186 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-spi-1.9.22.jar
+2025-09-23 16:18:29,187 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-file-1.9.22.jar
+2025-09-23 16:18:29,187 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-http-1.9.22.jar
+2025-09-23 16:18:29,188 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-wagon-1.9.22.jar
+2025-09-23 16:18:29,188 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-util-1.9.22.jar
+2025-09-23 16:18:29,188 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-3.9.9.jar
+2025-09-23 16:18:29,189 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-builder-3.9.9.jar
+2025-09-23 16:18:29,189 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-shared-utils-3.4.2.jar
+2025-09-23 16:18:29,189 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.inject-0.9.0.M3.jar
+2025-09-23 16:18:29,190 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.plexus-0.9.0.M3.jar
+2025-09-23 16:18:29,190 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-0.0.7.jar
+2025-09-23 16:18:29,191 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-1.2.0.jar
+2025-09-23 16:18:29,191 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-cipher-2.0.jar
+2025-09-23 16:18:29,191 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-classworlds-2.8.0.jar
+2025-09-23 16:18:29,192 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-component-annotations-2.1.0.jar
+2025-09-23 16:18:29,192 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-interpolation-1.27.jar
+2025-09-23 16:18:29,192 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-sec-dispatcher-2.0.jar
+2025-09-23 16:18:29,193 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-utils-3.5.1.jar
+2025-09-23 16:18:29,193 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-xml-3.0.1.jar
+2025-09-23 16:18:29,193 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-file-3.5.3.jar
+2025-09-23 16:18:29,193 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-3.5.3.jar
+2025-09-23 16:18:29,194 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-shared-3.5.3.jar
+2025-09-23 16:18:29,194 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-provider-api-3.5.3.jar
+2025-09-23 16:18:29,195 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.4.8.jre [18])
+2025-09-23 16:18:29,196 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava_33.4.8.jre.jar
+2025-09-23 16:18:29,196 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.17 [1004])
+2025-09-23 16:18:29,197 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\slf4j.api_2.0.17.jar
+2025-09-23 16:18:29,197 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.inject_1.0.0.v20091030 [1025])
+2025-09-23 16:18:29,198 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.inject_1.0.0.v20091030.jar
+2025-09-23 16:18:29,198 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.annotation_1.3.5.v20200909-1856 [45])
+2025-09-23 16:18:29,199 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.annotation_1.3.5.v20200909-1856.jar
+2025-09-23 16:18:29,199 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.9.0 [76])
+2025-09-23 16:18:29,200 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.cli_1.9.0.jar
+2025-09-23 16:18:29,200 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [78])
+2025-09-23 16:18:29,201 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2025-09-23 16:18:29,201 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.3 [19])
+2025-09-23 16:18:29,202 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava.failureaccess_1.0.3.jar
+2025-09-23 16:18:29,207 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\RISHAB~1.POR\AppData\Local\Temp\m2e-archetypeGenerator11176819465509599202":
+2025-09-23 16:18:29,223 [Worker-29: Launching mavenrun-0b2d50a1-8e73-4284-96dd-fc471c87fc0d] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.1 -DgroupId=com.coforge.training -DartifactId=hibernate-demo -Dversion=0.0.1-SNAPSHOT -Dpackage=com.coforge.training.hibernatedemo -DoutputDirectory=C:\Users\Rishabh.Porwal\web-workspace -Dstyle.color=always -U archetype:generate
+2025-09-23 16:19:27,221 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\pom.xml
+2025-09-23 16:19:32,082 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-demo:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\pom.xml.
+2025-09-23 16:19:34,501 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-demo/src/main/java
+2025-09-23 16:19:34,503 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-demo/src/main/resources
+2025-09-23 16:19:34,519 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-demo/src/test/java
+2025-09-23 16:19:34,521 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-demo/src/test/resources
+2025-09-23 16:19:34,779 [Worker-193: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 7 sec
+2025-09-23 16:19:35,304 [Worker-194: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\src\main\resources
+2025-09-23 16:19:35,308 [Worker-194: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\src\test\resources
+2025-09-23 16:21:32,666 [Worker-195: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:21:32,670 [Worker-195: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:31:07,616 [Worker-198: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-demo:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\pom.xml.
+2025-09-23 16:31:08,644 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:31:08,648 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:31:10,201 [Worker-200: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:31:10,204 [Worker-200: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:34:04,947 [Worker-198: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-demo:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-demo\pom.xml.
+2025-09-23 16:34:05,303 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:34:05,307 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:34:07,020 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:34:07,022 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:36:16,931 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:36:16,934 [Worker-198: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:42:44,829 [main] INFO  org.hibernate.cfg.Environment - Hibernate 3.5.6-Final
+2025-09-23 16:42:44,842 [main] INFO  org.hibernate.cfg.Environment - hibernate.properties not found
+2025-09-23 16:42:44,844 [main] INFO  org.hibernate.cfg.Environment - Bytecode provider name : javassist
+2025-09-23 16:42:44,851 [main] INFO  org.hibernate.cfg.Environment - using JDK 1.4 java.sql.Timestamp handling
+2025-09-23 16:47:19,283 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:47:19,286 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-23 16:47:19,441 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-23 16:47:19,444 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 09:51:11,132 [Worker-438: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 09:51:11,159 [Worker-438: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 09:54:17,720 [Worker-438: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 09:54:17,722 [Worker-438: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 09:54:34,828 [Worker-443: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 09:54:34,831 [Worker-443: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 09:55:02,082 [Worker-433: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 09:55:02,085 [Worker-433: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 09:58:35,269 [Worker-444: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 09:58:35,272 [Worker-444: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:06:36,573 [Worker-448: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:06:36,575 [Worker-448: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:21:27,895 [Worker-450: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:21:27,898 [Worker-450: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:22:12,284 [Worker-451: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:22:12,286 [Worker-451: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:22:15,862 [Worker-449: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:22:15,864 [Worker-449: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:26:24,349 [Worker-454: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:26:24,351 [Worker-454: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:29:05,453 [Worker-454: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:29:05,455 [Worker-454: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:30:32,043 [Worker-461: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:30:32,045 [Worker-461: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:32:08,637 [Worker-461: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:32:08,641 [Worker-461: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:36:38,403 [Worker-464: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:36:38,405 [Worker-464: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:36:41,966 [Worker-462: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:36:41,968 [Worker-462: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:37:50,706 [Worker-465: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:37:50,708 [Worker-465: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 10:38:13,694 [Worker-462: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 10:38:13,696 [Worker-462: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:40:36,497 [Worker-485: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:40:36,500 [Worker-485: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:40:41,552 [Worker-485: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:40:41,555 [Worker-485: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:46:11,787 [Worker-486: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:46:11,790 [Worker-486: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:48:09,411 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:48:09,413 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:49:02,012 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:49:02,014 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:50:02,930 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:50:02,932 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:50:48,431 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:50:48,433 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:51:54,138 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:51:54,141 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:52:52,363 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:52:52,365 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:53:44,138 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:53:44,140 [Worker-495: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:56:52,939 [Worker-499: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:56:52,941 [Worker-499: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 11:57:42,622 [Worker-486: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 11:57:42,625 [Worker-486: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:05:16,216 [Worker-499: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:05:16,218 [Worker-499: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:05:19,535 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:05:19,537 [Worker-494: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:08:51,574 [Worker-503: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:08:51,577 [Worker-503: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:08:56,035 [Worker-501: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:08:56,037 [Worker-501: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:10:00,905 [Worker-502: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:10:00,908 [Worker-502: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:11:41,553 [Worker-507: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:11:41,561 [Worker-507: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:11:54,441 [Worker-507: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:11:54,443 [Worker-507: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:13:48,125 [Worker-509: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:13:48,127 [Worker-509: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:14:33,101 [Worker-509: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:14:33,103 [Worker-509: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:15:11,979 [Worker-506: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:15:11,981 [Worker-506: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:15:49,623 [Worker-511: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:15:49,625 [Worker-511: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:19:55,946 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:19:55,949 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:20:20,014 [Worker-496: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:20:20,016 [Worker-496: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:28:17,411 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:28:17,414 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:31:22,338 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:31:22,340 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:32:26,258 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:32:26,260 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:34:13,284 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:34:13,287 [Worker-512: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:34:46,442 [Worker-513: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:34:46,444 [Worker-513: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:41:37,828 [Worker-496: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:41:37,831 [Worker-496: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:41:41,345 [Worker-515: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:41:41,347 [Worker-515: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:43:51,165 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:43:51,168 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:44:32,931 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:44:32,934 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:48:32,090 [Worker-520: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:48:32,090 [Worker-520: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:49:25,465 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:49:25,467 [Worker-514: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 12:59:16,129 [Worker-525: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 12:59:16,131 [Worker-525: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 14:31:54,144 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013 [639])
+2025-09-24 14:31:54,146 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013
+2025-09-24 14:31:54,146 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\aopalliance-1.0.jar
+2025-09-24 14:31:54,146 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\guice-5.1.0.jar
+2025-09-24 14:31:54,147 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpclient-4.5.14.jar
+2025-09-24 14:31:54,147 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpcore-4.4.16.jar
+2025-09-24 14:31:54,147 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jansi-2.4.1.jar
+2025-09-24 14:31:54,147 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jcl-over-slf4j-1.7.36.jar
+2025-09-24 14:31:54,148 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-artifact-3.9.9.jar
+2025-09-24 14:31:54,148 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-builder-support-3.9.9.jar
+2025-09-24 14:31:54,148 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-compat-3.9.9.jar
+2025-09-24 14:31:54,148 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-core-3.9.9.jar
+2025-09-24 14:31:54,149 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-embedder-3.9.9.jar
+2025-09-24 14:31:54,149 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-3.9.9.jar
+2025-09-24 14:31:54,149 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-builder-3.9.9.jar
+2025-09-24 14:31:54,149 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-plugin-api-3.9.9.jar
+2025-09-24 14:31:54,150 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-repository-metadata-3.9.9.jar
+2025-09-24 14:31:54,150 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-api-1.9.22.jar
+2025-09-24 14:31:54,150 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-connector-basic-1.9.22.jar
+2025-09-24 14:31:54,150 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-impl-1.9.22.jar
+2025-09-24 14:31:54,151 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-named-locks-1.9.22.jar
+2025-09-24 14:31:54,151 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-provider-3.9.9.jar
+2025-09-24 14:31:54,151 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-spi-1.9.22.jar
+2025-09-24 14:31:54,151 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-file-1.9.22.jar
+2025-09-24 14:31:54,152 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-http-1.9.22.jar
+2025-09-24 14:31:54,152 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-wagon-1.9.22.jar
+2025-09-24 14:31:54,152 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-util-1.9.22.jar
+2025-09-24 14:31:54,153 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-3.9.9.jar
+2025-09-24 14:31:54,153 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-builder-3.9.9.jar
+2025-09-24 14:31:54,153 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-shared-utils-3.4.2.jar
+2025-09-24 14:31:54,153 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.inject-0.9.0.M3.jar
+2025-09-24 14:31:54,154 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.plexus-0.9.0.M3.jar
+2025-09-24 14:31:54,154 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-0.0.7.jar
+2025-09-24 14:31:54,154 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-1.2.0.jar
+2025-09-24 14:31:54,154 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-cipher-2.0.jar
+2025-09-24 14:31:54,155 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-classworlds-2.8.0.jar
+2025-09-24 14:31:54,155 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-component-annotations-2.1.0.jar
+2025-09-24 14:31:54,155 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-interpolation-1.27.jar
+2025-09-24 14:31:54,155 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-sec-dispatcher-2.0.jar
+2025-09-24 14:31:54,156 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-utils-3.5.1.jar
+2025-09-24 14:31:54,156 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-xml-3.0.1.jar
+2025-09-24 14:31:54,156 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-file-3.5.3.jar
+2025-09-24 14:31:54,156 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-3.5.3.jar
+2025-09-24 14:31:54,156 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-shared-3.5.3.jar
+2025-09-24 14:31:54,157 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-provider-api-3.5.3.jar
+2025-09-24 14:31:54,157 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.4.8.jre [18])
+2025-09-24 14:31:54,158 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava_33.4.8.jre.jar
+2025-09-24 14:31:54,158 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.17 [1004])
+2025-09-24 14:31:54,159 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\slf4j.api_2.0.17.jar
+2025-09-24 14:31:54,159 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.inject_1.0.0.v20091030 [1025])
+2025-09-24 14:31:54,159 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.inject_1.0.0.v20091030.jar
+2025-09-24 14:31:54,159 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.annotation_1.3.5.v20200909-1856 [45])
+2025-09-24 14:31:54,160 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.annotation_1.3.5.v20200909-1856.jar
+2025-09-24 14:31:54,160 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.9.0 [76])
+2025-09-24 14:31:54,161 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.cli_1.9.0.jar
+2025-09-24 14:31:54,161 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [78])
+2025-09-24 14:31:54,162 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2025-09-24 14:31:54,162 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.3 [19])
+2025-09-24 14:31:54,163 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava.failureaccess_1.0.3.jar
+2025-09-24 14:31:54,166 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\RISHAB~1.POR\AppData\Local\Temp\m2e-archetypeGenerator404895877267001134":
+2025-09-24 14:31:54,166 [Worker-544: Launching mavenrun-2489367e-3861-479d-8442-993c0bc7d65a] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.0 -DgroupId=com.coforge.training -DartifactId=hibernate-web -Dversion=0.0.1-SNAPSHOT -Dpackage=com.coforge.training.hibernateweb -DoutputDirectory=C:\Users\Rishabh.Porwal\web-workspace -Dstyle.color=always -U archetype:generate
+2025-09-24 14:32:14,996 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml
+2025-09-24 14:32:15,249 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-24 14:32:16,865 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-web/src/main/java
+2025-09-24 14:32:16,866 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-web/src/main/resources
+2025-09-24 14:32:16,867 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-web/src/test/java
+2025-09-24 14:32:16,867 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-web/src/test/resources
+2025-09-24 14:32:19,746 [Worker-549: Creating maven-archetype-webapp] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 4 sec
+2025-09-24 14:32:20,245 [Worker-555: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 14:32:20,247 [Worker-555: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 14:32:20,248 [Worker-555: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 14:32:20,249 [Worker-555: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 14:50:00,720 [main] INFO  org.hibernate.cfg.Configuration - configuring from XML document
+2025-09-24 14:50:00,723 [main] INFO  org.hibernate.cfg.Configuration - Configured SessionFactory: null
+2025-09-24 14:53:30,932 [Worker-564: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 14:53:30,976 [Worker-564: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 14:56:42,609 [Worker-560: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 14:56:42,615 [Worker-560: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2025-09-24 14:57:06,704 [Worker-564: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-24 14:57:09,041 [Worker-564: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 14:57:09,043 [Worker-564: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 14:57:09,044 [Worker-564: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 14:57:09,046 [Worker-564: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 14:57:09,049 [Worker-564: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Changed resources require a complete clean of filtered resources of hibernate-web
+2025-09-24 14:57:09,051 [Worker-564: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Executing resource filtering for hibernate-web
+2025-09-24 15:27:54,645 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-24 15:29:37,207 [Worker-0: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:29:37,211 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:29:37,215 [Worker-0: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:29:37,217 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:30:40,181 [Worker-30: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:30:40,183 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:30:40,185 [Worker-30: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:30:40,186 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:31:50,538 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:31:50,542 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:31:50,544 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:31:50,546 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:32:44,580 [Worker-21: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:32:44,583 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:32:44,585 [Worker-21: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:32:44,586 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:32:52,317 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:32:52,320 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:32:52,321 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:32:52,322 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:33:09,021 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:09,023 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:33:09,025 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:09,026 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:33:18,415 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:18,438 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:33:18,441 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:18,442 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:33:33,453 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:33,455 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:33:33,457 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:33:33,458 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:34:52,742 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:34:52,744 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:34:52,746 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:34:52,748 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:35:38,143 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:35:38,145 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:35:38,210 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:35:38,211 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:37:52,950 [Worker-6: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:37:52,953 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:37:52,957 [Worker-6: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:37:52,959 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:38:07,533 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:38:07,535 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:38:07,541 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:38:07,542 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:39:16,604 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:39:16,607 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:39:16,609 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:39:16,610 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:41:18,006 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:41:18,009 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:41:18,013 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:41:18,015 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:42:01,593 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:42:01,596 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 15:42:01,600 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:42:01,602 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:42:05,878 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:42:05,881 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 15:42:05,884 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:42:05,885 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:43:21,012 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:43:21,016 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:43:21,017 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:43:21,019 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:43:55,091 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:43:55,094 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:43:55,096 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:43:55,097 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:44:42,497 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:44:42,500 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:44:42,502 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:44:42,504 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 15:45:01,808 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:45:01,811 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 15:45:01,814 [Worker-9: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 15:45:01,815 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:01:30,876 [Worker-44: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:01:30,879 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:01:30,882 [Worker-44: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:01:30,884 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:06:41,061 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:06:41,063 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:06:41,066 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:06:41,067 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:10:03,546 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:10:03,549 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:10:03,551 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:10:03,552 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:28:51,912 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:28:51,915 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 16:28:51,917 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:28:51,920 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:29:33,840 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:29:33,843 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:29:33,845 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:29:33,846 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:33:05,284 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:33:05,286 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:33:05,289 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:33:05,290 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:42:56,579 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:42:56,582 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 16:42:56,587 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:42:56,589 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:52:00,591 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:52:00,593 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:52:00,596 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:52:00,598 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:57:47,262 [Worker-56: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-24 16:57:48,465 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:57:48,470 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 16:57:48,473 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:57:48,474 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:57:48,477 [Worker-56: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Changed resources require a complete clean of filtered resources of hibernate-web
+2025-09-24 16:57:48,479 [Worker-56: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Executing resource filtering for hibernate-web
+2025-09-24 16:57:48,942 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:57:48,944 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:57:48,952 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:57:48,953 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:59:49,451 [Worker-55: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-24 16:59:50,233 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:59:50,236 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-24 16:59:50,240 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:59:50,241 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 16:59:50,241 [Worker-55: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Changed resources require a complete clean of filtered resources of hibernate-web
+2025-09-24 16:59:50,241 [Worker-55: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Executing resource filtering for hibernate-web
+2025-09-24 16:59:51,475 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:59:51,476 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-24 16:59:51,625 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 16:59:51,626 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-24 17:08:30,003 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 17:08:30,005 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-24 17:08:30,009 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-24 17:08:30,011 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:02:59,548 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013 [639])
+2025-09-25 10:02:59,765 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013
+2025-09-25 10:02:59,766 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\aopalliance-1.0.jar
+2025-09-25 10:02:59,766 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\guice-5.1.0.jar
+2025-09-25 10:02:59,766 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpclient-4.5.14.jar
+2025-09-25 10:02:59,767 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpcore-4.4.16.jar
+2025-09-25 10:02:59,767 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jansi-2.4.1.jar
+2025-09-25 10:02:59,767 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jcl-over-slf4j-1.7.36.jar
+2025-09-25 10:02:59,768 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-artifact-3.9.9.jar
+2025-09-25 10:02:59,768 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-builder-support-3.9.9.jar
+2025-09-25 10:02:59,769 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-compat-3.9.9.jar
+2025-09-25 10:02:59,769 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-core-3.9.9.jar
+2025-09-25 10:02:59,770 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-embedder-3.9.9.jar
+2025-09-25 10:02:59,770 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-3.9.9.jar
+2025-09-25 10:02:59,771 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-builder-3.9.9.jar
+2025-09-25 10:02:59,771 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-plugin-api-3.9.9.jar
+2025-09-25 10:02:59,771 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-repository-metadata-3.9.9.jar
+2025-09-25 10:02:59,771 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-api-1.9.22.jar
+2025-09-25 10:02:59,772 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-connector-basic-1.9.22.jar
+2025-09-25 10:02:59,772 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-impl-1.9.22.jar
+2025-09-25 10:02:59,772 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-named-locks-1.9.22.jar
+2025-09-25 10:02:59,773 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-provider-3.9.9.jar
+2025-09-25 10:02:59,773 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-spi-1.9.22.jar
+2025-09-25 10:02:59,773 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-file-1.9.22.jar
+2025-09-25 10:02:59,774 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-http-1.9.22.jar
+2025-09-25 10:02:59,774 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-wagon-1.9.22.jar
+2025-09-25 10:02:59,774 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-util-1.9.22.jar
+2025-09-25 10:02:59,775 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-3.9.9.jar
+2025-09-25 10:02:59,775 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-builder-3.9.9.jar
+2025-09-25 10:02:59,775 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-shared-utils-3.4.2.jar
+2025-09-25 10:02:59,775 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.inject-0.9.0.M3.jar
+2025-09-25 10:02:59,776 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.plexus-0.9.0.M3.jar
+2025-09-25 10:02:59,776 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-0.0.7.jar
+2025-09-25 10:02:59,776 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-1.2.0.jar
+2025-09-25 10:02:59,777 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-cipher-2.0.jar
+2025-09-25 10:02:59,777 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-classworlds-2.8.0.jar
+2025-09-25 10:02:59,777 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-component-annotations-2.1.0.jar
+2025-09-25 10:02:59,778 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-interpolation-1.27.jar
+2025-09-25 10:02:59,778 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-sec-dispatcher-2.0.jar
+2025-09-25 10:02:59,778 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-utils-3.5.1.jar
+2025-09-25 10:02:59,778 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-xml-3.0.1.jar
+2025-09-25 10:02:59,779 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-file-3.5.3.jar
+2025-09-25 10:02:59,779 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-3.5.3.jar
+2025-09-25 10:02:59,779 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-shared-3.5.3.jar
+2025-09-25 10:02:59,780 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-provider-api-3.5.3.jar
+2025-09-25 10:02:59,781 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.4.8.jre [18])
+2025-09-25 10:02:59,782 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava_33.4.8.jre.jar
+2025-09-25 10:02:59,782 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.17 [1004])
+2025-09-25 10:02:59,783 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\slf4j.api_2.0.17.jar
+2025-09-25 10:02:59,783 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.inject_1.0.0.v20091030 [1025])
+2025-09-25 10:02:59,783 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.inject_1.0.0.v20091030.jar
+2025-09-25 10:02:59,783 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.annotation_1.3.5.v20200909-1856 [45])
+2025-09-25 10:02:59,784 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\javax.annotation_1.3.5.v20200909-1856.jar
+2025-09-25 10:02:59,784 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.9.0 [76])
+2025-09-25 10:02:59,785 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.cli_1.9.0.jar
+2025-09-25 10:02:59,785 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [78])
+2025-09-25 10:02:59,785 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2025-09-25 10:02:59,786 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.3 [19])
+2025-09-25 10:02:59,786 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\Rishabh.Porwal\.p2\pool\plugins\com.google.guava.failureaccess_1.0.3.jar
+2025-09-25 10:02:59,792 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\RISHAB~1.POR\AppData\Local\Temp\m2e-archetypeGenerator10491821649596229675":
+2025-09-25 10:02:59,793 [Worker-46: Launching mavenrun-57241d27-19fc-4176-8337-33ca04486f43] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.0 -DgroupId=com.coforge.training -DartifactId=hibernate-web -Dversion=0.0.1-SNAPSHOT -Dpackage=com.coforge.training.hibernateweb -DoutputDirectory=C:\Users\Rishabh.Porwal\web-workspace -Dstyle.color=always -U archetype:generate
+2025-09-25 10:03:10,541 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml
+2025-09-25 10:03:10,966 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-25 10:03:11,871 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-web/src/main/java
+2025-09-25 10:03:11,875 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-web/src/main/resources
+2025-09-25 10:03:11,876 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /hibernate-web/src/test/java
+2025-09-25 10:03:11,877 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /hibernate-web/src/test/resources
+2025-09-25 10:03:13,366 [Worker-55: Creating maven-archetype-webapp] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 2 sec
+2025-09-25 10:03:13,606 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:03:13,608 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:03:13,611 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:03:13,612 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:03:14,493 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:03:14,497 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:03:14,499 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:03:14,501 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:05:13,365 [Worker-52: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:13,368 [Worker-52: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:05:13,370 [Worker-52: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:13,373 [Worker-52: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:05:35,212 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:35,215 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:05:35,217 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:35,219 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:05:53,440 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:53,442 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:05:53,444 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:05:53,446 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:06:35,975 [main] INFO  org.hibernate.cfg.Environment - Hibernate 3.5.6-Final
+2025-09-25 10:06:35,978 [main] INFO  org.hibernate.cfg.Environment - hibernate.properties not found
+2025-09-25 10:06:35,985 [main] INFO  org.hibernate.cfg.Environment - Bytecode provider name : javassist
+2025-09-25 10:06:35,992 [main] INFO  org.hibernate.cfg.Environment - using JDK 1.4 java.sql.Timestamp handling
+2025-09-25 10:07:30,364 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:07:30,367 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:07:30,369 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:07:30,370 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:09:04,190 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:04,193 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:09:04,195 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:04,196 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:09:32,360 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:32,362 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:09:32,363 [Worker-55: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:32,364 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:09:58,000 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:58,002 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:09:58,005 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:09:58,007 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:11:01,462 [Worker-56: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.maven.ide.eclipse.wtp.WarLifecycleMapping lifecycle mapping for MavenProject: com.coforge.training:hibernate-web:0.0.1-SNAPSHOT @ C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\pom.xml.
+2025-09-25 10:11:02,229 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:11:02,232 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:11:02,235 [Worker-56: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:11:02,236 [Worker-56: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:11:02,237 [Worker-56: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Changed resources require a complete clean of filtered resources of hibernate-web
+2025-09-25 10:11:02,237 [Worker-56: Building] INFO  o.e.m.w.i.f.ResourceFilteringBuildParticipant - Executing resource filtering for hibernate-web
+2025-09-25 10:12:44,668 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:12:44,668 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:12:44,668 [Worker-54: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:12:44,668 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:16:02,348 [Worker-57: Building Project hibernate-web] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:16:02,350 [Worker-57: Building Project hibernate-web] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:16:02,351 [Worker-57: Building Project hibernate-web] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:16:02,352 [Worker-57: Building Project hibernate-web] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:16:20,489 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:16:20,491 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:16:20,493 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:16:20,494 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:17:27,391 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-25 10:18:55,257 [Worker-26: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:18:55,262 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:18:55,265 [Worker-26: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:18:55,266 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:21:32,033 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:21:32,036 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:21:32,038 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:21:32,039 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:22:08,980 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:22:08,983 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:22:08,986 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:22:08,988 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:22:42,323 [Worker-31: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:22:42,326 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:22:42,328 [Worker-31: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:22:42,329 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:27:30,547 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:27:30,549 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:27:30,551 [Worker-35: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:27:30,552 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:28:11,867 [Worker-36: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:28:11,871 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:28:11,883 [Worker-36: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:28:11,885 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:30:35,724 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:30:35,726 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:30:35,731 [Worker-25: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:30:35,732 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:31:06,663 [Worker-34: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:31:06,666 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:31:06,672 [Worker-34: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:31:06,674 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:32:32,231 [Worker-34: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:32:32,234 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:32:32,240 [Worker-34: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:32:32,241 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:33:46,788 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:33:46,792 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:33:46,794 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:33:46,796 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:34:29,684 [Worker-38: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:34:29,686 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 10:34:29,689 [Worker-38: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:34:29,690 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:35:00,603 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:35:00,606 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:35:00,607 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:35:00,608 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:38:38,053 [Worker-44: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:38:38,055 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 10:38:38,058 [Worker-44: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:38:38,060 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:40:58,079 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:40:58,082 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 10:40:58,085 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:40:58,086 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:43:26,100 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:43:26,103 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:43:26,104 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:43:26,105 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:44:30,722 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:44:30,725 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:44:30,731 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:44:30,733 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:45:36,522 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:45:36,526 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 10:45:36,528 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:45:36,529 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:49:06,977 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:49:06,979 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 10:49:06,982 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:49:06,983 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:57:42,084 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:57:42,087 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:57:42,092 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:57:42,093 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 10:59:48,251 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:59:48,253 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 10:59:48,258 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 10:59:48,259 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:00:00,863 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:00:00,866 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:00:00,868 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:00:00,869 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:08:27,874 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:08:27,876 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:08:27,878 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:08:27,879 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:08:58,762 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:08:58,764 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:08:58,765 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:08:58,767 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:54:54,913 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:54:54,917 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:54:54,919 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:54:54,920 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:55:28,107 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:55:28,109 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:55:28,111 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:55:28,112 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:56:11,630 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:56:11,633 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 11:56:11,634 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:56:11,635 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 11:58:40,670 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:58:40,673 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 11:58:40,675 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 11:58:40,676 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:00:09,688 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:00:09,691 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:00:09,693 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:00:09,694 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:03:17,148 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:03:17,151 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:03:17,152 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:03:17,153 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:08:58,931 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:08:58,934 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:08:58,936 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:08:58,937 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:10:14,154 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:10:14,157 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:10:14,159 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:10:14,160 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:10:28,020 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:10:28,022 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:10:28,024 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:10:28,025 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:11:32,378 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:11:32,380 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:11:32,381 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:11:32,382 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:11:57,102 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:11:57,104 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:11:57,109 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:11:57,111 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:14:49,679 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:14:49,681 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:14:49,684 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:14:49,685 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:15:57,030 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:15:57,033 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 12:15:57,038 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:15:57,039 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:16:24,771 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:16:24,774 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:16:24,778 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:16:24,779 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:17:18,128 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:17:18,130 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:17:18,133 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:17:18,134 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:21:09,847 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:21:09,850 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:21:09,852 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:21:09,854 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:22:14,301 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:22:14,304 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 12:22:14,306 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:22:14,307 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:22:38,460 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:22:38,462 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:22:38,464 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:22:38,465 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:25:07,218 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:25:07,221 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:25:07,223 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:25:07,225 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:25:39,312 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:25:39,315 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:25:39,317 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:25:39,318 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:27:40,474 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:27:40,477 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:27:40,478 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:27:40,479 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:37:42,748 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:37:42,751 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 12:37:42,755 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:37:42,756 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 12:57:44,670 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:57:44,673 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 12:57:44,674 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 12:57:44,676 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:33:12,340 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:33:12,342 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:33:12,346 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:33:12,347 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:37:03,356 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:37:03,359 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:37:03,361 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:37:03,362 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:37:39,795 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:37:39,798 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 14:37:39,802 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:37:39,804 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:38:37,749 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:38:37,752 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:38:37,753 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:38:37,755 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:39:17,952 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:17,952 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:39:17,967 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:17,967 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:39:32,367 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:32,370 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:39:32,371 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:32,372 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:39:58,203 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:58,206 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:39:58,207 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:39:58,208 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:41:00,961 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:41:00,963 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:41:00,966 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:41:00,967 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:43:53,179 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:43:53,182 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:43:53,184 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:43:53,186 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:45:48,469 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:45:48,471 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:45:48,474 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:45:48,475 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:47:18,258 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:47:18,260 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:47:18,263 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:47:18,264 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:51:04,724 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:51:04,727 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:51:04,729 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:51:04,730 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:53:25,593 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:53:25,596 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:53:25,598 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:53:25,600 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:56:43,475 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:56:43,475 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:56:43,491 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:56:43,494 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:57:30,821 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:57:30,823 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 14:57:30,826 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:57:30,828 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 14:57:37,525 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:57:37,529 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 14:57:37,531 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 14:57:37,532 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:13:41,883 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:13:41,885 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:13:41,888 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:13:41,889 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:16:09,199 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:16:09,201 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:16:09,205 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:16:09,207 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:18:34,840 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:18:34,844 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:18:34,846 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:18:34,847 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:20:00,910 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:20:00,913 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:20:00,915 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:20:00,917 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:20:54,817 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:20:54,820 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 16:20:54,824 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:20:54,826 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:21:33,584 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:21:33,587 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:21:33,591 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:21:33,592 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:23:26,934 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:23:26,937 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:23:26,939 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:23:26,940 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:24:29,437 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:24:29,441 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:24:29,443 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:24:29,445 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:25:14,129 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:25:14,131 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:25:14,133 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:25:14,134 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:25:38,074 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:25:38,077 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:25:38,078 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:25:38,079 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:27:05,049 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:27:05,052 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:27:05,054 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:27:05,055 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:27:17,648 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:27:17,650 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:27:17,653 [Worker-39: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:27:17,654 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:29:14,079 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:29:14,081 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:29:14,084 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:29:14,085 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:29:30,299 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:29:30,302 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:29:30,304 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:29:30,305 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:33:51,656 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:33:51,660 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:33:51,662 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:33:51,663 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:35:22,939 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:35:22,942 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:35:22,943 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:35:22,944 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:35:40,685 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:35:40,687 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:35:40,689 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:35:40,690 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:36:43,703 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:36:43,706 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:36:43,708 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:36:43,709 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:38:21,184 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:38:21,187 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:38:21,188 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:38:21,189 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:42:20,222 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:42:20,224 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:42:20,227 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:42:20,229 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:44:15,665 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:44:15,668 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:44:15,671 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:44:15,672 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:45:08,582 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:45:08,584 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:45:08,587 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:45:08,588 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:46:31,236 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:46:31,238 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:46:31,241 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:46:31,242 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:47:27,533 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:47:27,535 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:47:27,538 [Worker-50: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:47:27,539 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:48:28,336 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:48:28,338 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:48:28,341 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:48:28,342 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:50:09,415 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:50:09,418 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-09-25 16:50:09,422 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:50:09,423 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:51:08,176 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:51:08,178 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:51:08,181 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:51:08,182 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:52:59,848 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:52:59,851 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:52:59,854 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:52:59,856 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:53:33,692 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:53:33,695 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:53:33,696 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:53:33,698 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:53:49,415 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:53:49,419 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:53:49,420 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:53:49,423 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:54:34,801 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:54:34,805 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:54:34,806 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:54:34,808 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:54:54,274 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:54:54,277 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:54:54,278 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:54:54,280 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:55:26,139 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:55:26,142 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:55:26,145 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:55:26,148 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:57:29,453 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:57:29,456 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-25 16:57:29,459 [Worker-45: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:57:29,461 [Worker-45: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:57:44,889 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:57:44,893 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:57:44,894 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:57:44,896 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-25 16:59:58,106 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:59:58,110 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-25 16:59:58,111 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-25 16:59:58,113 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:38:45,560 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:38:45,565 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 10:38:45,569 [Worker-51: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:38:45,572 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:43:03,082 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:43:03,086 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 10:43:03,088 [Worker-53: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:43:03,091 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:51:21,747 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:51:21,750 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-26 10:51:21,757 [Worker-42: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:51:21,760 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:55:01,444 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:55:01,449 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-26 10:55:01,452 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:55:01,456 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:55:13,591 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:55:13,596 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 10:55:13,598 [Worker-47: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:55:13,600 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 10:59:04,890 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:59:04,895 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 10:59:04,897 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 10:59:04,900 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 11:00:55,539 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:00:55,544 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 11:00:55,545 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:00:55,548 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 11:01:14,612 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:01:14,616 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-26 11:01:14,621 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:01:14,624 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 11:02:06,903 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:02:06,908 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-09-26 11:02:06,911 [Worker-48: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:02:06,913 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 11:05:16,407 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:05:16,412 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 11:05:16,413 [Worker-49: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:05:16,416 [Worker-49: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 11:08:34,379 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:08:34,383 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 11:08:34,385 [Worker-41: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 11:08:34,388 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources
+2025-09-26 14:38:27,282 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 14:38:27,289 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-09-26 14:38:27,294 [Worker-46: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-09-26 14:38:27,297 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Rishabh.Porwal\web-workspace\hibernate-web\src\test\resources

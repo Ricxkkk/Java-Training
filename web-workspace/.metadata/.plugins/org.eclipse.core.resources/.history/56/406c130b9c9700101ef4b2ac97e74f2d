@@ -1,0 +1,12 @@
+package com.coforge.training.empsoft.bean.dao;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 22, 2025
+*Time     :3:31:32 PM
+*Project  :EmployeeCRUD
+*/
+
+public class EmployeeDAO {
+
+}

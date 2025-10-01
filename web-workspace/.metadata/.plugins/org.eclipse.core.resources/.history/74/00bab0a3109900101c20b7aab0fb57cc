@@ -1,0 +1,17 @@
+package com.coforge.training.hibernatedemo;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 24, 2025
+*Time     :11:57:42 AM
+*Project  :hibernate-demo
+*/
+
+public class ProductApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

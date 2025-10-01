@@ -1,0 +1,17 @@
+package basics;
+
+/**
+* Author :Rishabh.Porwal
+* Date   :Sep 1, 2025
+* Time   :11:52:48 AM
+* Project:CoreJava
+*/
+
+public class TernaryDemo2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

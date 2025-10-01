@@ -1,0 +1,18 @@
+package com.coforge.training.springcore;
+
+import com.coforge.training.springcore.model.Airline;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 26, 2025
+*Time    :4:51:50 PM
+*Project :spring-core
+*/
+
+public class AirlineService {
+	
+	public Airline getSimpleAirline() {
+		return new Airline("AirIndia",101,"India");
+	}
+
+}

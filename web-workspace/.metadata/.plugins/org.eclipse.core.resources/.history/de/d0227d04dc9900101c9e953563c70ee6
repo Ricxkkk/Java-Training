@@ -1,0 +1,12 @@
+package com.coforge.training.hibernateweb.dao;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 25, 2025
+*Time     :12:17:17 PM
+*Project  :hibernate-web
+*/
+
+public class EmployeeDAO {
+
+}

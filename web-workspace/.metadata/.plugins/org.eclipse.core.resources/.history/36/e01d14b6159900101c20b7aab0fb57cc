@@ -1,0 +1,12 @@
+package com.coforge.training.hibernatedemo.model;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 24, 2025
+*Time     :12:19:55 PM
+*Project  :hibernate-demo
+*/
+
+public class Student {
+
+}

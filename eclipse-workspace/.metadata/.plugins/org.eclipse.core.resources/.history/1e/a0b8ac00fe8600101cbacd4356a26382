@@ -1,0 +1,17 @@
+package basics;
+
+/**
+* Author :Rishabh.Porwal
+* Date   :Sep 1, 2025
+* Time   :12:04:55 PM
+* Project:CoreJava
+*/
+
+public class SwitchDemo1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

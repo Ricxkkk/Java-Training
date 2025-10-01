@@ -1,0 +1,12 @@
+package com.coforge.training.hibernateweb.dao;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 26, 2025
+*Time     :10:51:21 AM
+*Project  :hibernate-web
+*/
+
+public class CriteriaDAO {
+
+}

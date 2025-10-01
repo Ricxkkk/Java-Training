@@ -1,0 +1,12 @@
+package com.coforge.training.hibernateweb.model;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 25, 2025
+*Time     :4:45:08 PM
+*Project  :hibernate-web
+*/
+
+public class SavingsAccount {
+
+}

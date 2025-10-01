@@ -1,0 +1,12 @@
+package com.coforge.training.springcore.model;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 27, 2025
+*Time    :10:38:36 AM
+*Project :spring-core
+*/
+
+public class Person {
+
+}

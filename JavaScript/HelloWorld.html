@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Embedded In HTML</title>
+</head>
+<body>
+    <h1 style="color: brown;">Java Script Introduction</h1>
+    <hr>
+    <script>
+        //Javascript code here  ; ; HTML is a static web page
+        //Javascript is case sensitive  , JS is a client side scripting language, dynamic web pages on client side
+        document.writeln("Hello World from Java Script");
+        document.writeln("<br> This is a New Line");
+        document.writeln("<h2> Hello World Again from Java Script</h2>") 
+        
+        /* JS code to Add 2 NO.*/
+        var num1, num2, sum;  //JS Takes dynamic data types
+        
+        //prompt - used to take input from user at runtime
+        name = prompt("Enter your name : ");
+        num1 = parseInt(prompt("Enter First Number :"));
+        num2 = parseInt(prompt("Enter Second Number :"));
+
+        sum = num1+num2;
+
+        //Prints value is console
+        console.log(sum);
+        console.log(name);
+
+        document.write("<br>"+"Hello "+name+"<br>");
+        document.write("The Addition of Numbers is: "+sum)
+
+        alert("Thank You JS" +name);
+        alert(100+300);
+        </script>
+        <h3>Thank you. HTML</h3>
+</body>
+</html>

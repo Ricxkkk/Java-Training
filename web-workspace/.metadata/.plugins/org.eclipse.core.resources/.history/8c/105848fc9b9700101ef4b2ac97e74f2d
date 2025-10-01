@@ -1,0 +1,12 @@
+package com.coforge.training.empsoft.bean;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 22, 2025
+*Time     :3:21:30 PM
+*Project  :EmployeeCRUD
+*/
+
+public class Employee {
+
+}

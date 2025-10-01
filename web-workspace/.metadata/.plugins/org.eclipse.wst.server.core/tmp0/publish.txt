@@ -1,0 +1,5 @@
+#Tomcat publish data
+#Fri Sep 26 11:08:35 IST 2025
+org.eclipse.jst.jee.server\:EmployeeCRUD=C\:\\apache-tomcat-10.1.46\\wtpwebapps\\EmployeeCRUD
+org.eclipse.jst.jee.server\:ShopStop=C\:\\apache-tomcat-10.1.46\\wtpwebapps\\ShopStop
+org.eclipse.jst.jee.server\:hibernate-web=C\:\\apache-tomcat-10.1.46\\wtpwebapps\\hibernate-web

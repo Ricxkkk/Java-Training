@@ -1,0 +1,12 @@
+package com.coforge.training.helloworld.model;
+
+/**
+*Author  :Rishabh.Porwal
+*Date    :Sep 29, 2025
+*Time    :2:58:01 PM
+*Project :hello-world
+*/
+
+public class Employee {
+
+}

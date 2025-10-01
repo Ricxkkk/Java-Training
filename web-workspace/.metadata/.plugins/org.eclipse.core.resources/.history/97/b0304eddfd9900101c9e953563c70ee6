@@ -1,0 +1,12 @@
+package com.coforge.training.hibernateweb.dao;
+
+/**
+*Author   :Rishabh.Porwal
+*Date     :Sep 25, 2025
+*Time     :4:21:33 PM
+*Project  :hibernate-web
+*/
+
+public class ShoppingDAO {
+
+}
